@@ -1,8 +1,9 @@
-const hello = require("./eng")
+// default exports
+const hello = require("./message")
 
 // named exports
-const {multiply, divide} = require("./math")
+const {multiply, divide} = require("./calculator")
 
 hello()
-console.log(add(4, 3))
-console.log(subtract(15, 3))
+console.log(multiply(4, 3))
+console.log(divide(15, 3))
